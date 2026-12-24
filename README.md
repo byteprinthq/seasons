@@ -3,6 +3,8 @@
 Dress your panel for a time of the year. Lanterns in Ramadan, sweets and bunting for Eid, quiet snow in winter, a birthday with balloons: by a plan for the whole
 year, or right now.
 
+Made by [Zrzur](https://zrzur.com), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+
 ![The page of Seasons: the celebrations that come next, each with a switch, and a preview](art/page.webp)
 
 ## What you get
@@ -147,11 +149,14 @@ Your plans and everybody's choice go with it. Only one word stays in the browser
 
 `tests/` holds what is checked: the calendar (`units.php`), rights and wrong input (`rules.php`), and that page and panel count the same days (`year.mjs`).
 
-By Zrzur.
+## Made by Zrzur
+
+This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
 
-[PolyForm Perimeter 1.0.0](LICENSE). Copyright (c) 2026 Zrzur. In plain words (the licence itself is what counts):
+[PolyForm Perimeter 1.0.0](LICENSE). Copyright (c) 2026 [Zrzur](https://zrzur.com). In plain words (the licence itself is what counts):
 
 - You may use it for free, also on a panel you earn money with.
 - You may read the code, change it for yourself, and send changes back.
