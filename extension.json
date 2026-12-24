@@ -1,0 +1,21 @@
+{
+  "id": "seasons",
+  "name": "Seasons",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "Dress your panel for Ramadan, both Eids, Christmas, New Year and 25 more celebrations, or for the season. The right days come by themselves, and everybody can switch it off.",
+  "keywords": ["decoration", "holidays", "ramadan", "christmas", "snow"],
+  "provider": "Seasons\\SeasonsProvider",
+  "autoload": { "Seasons\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.4", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "seasn",
+    "screens": [
+      { "id": "admin", "area": "admin", "path": "seasons", "nav": { "label": "Seasons", "icon": "leaf", "order": 48 } }
+    ]
+  }
+}
