@@ -12,6 +12,9 @@ final class SeasonsProvider extends ExtensionProvider
     {
         $this->loadExtensionTranslations();
         $this->registerSettings(new Live($this->settings()));
-        $this->registerApiRoutes();
+        // Only for our own addresses: routes nobody asks for make every page of the panel slower.
+        if (OwnRoutes::needed($this->id())) {
+            $this->registerApiRoutes();
+        }
     }
 }

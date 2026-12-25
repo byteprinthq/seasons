@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Every page of the panel starts faster: the addresses of Seasons are only read when somebody asks for them
+
 ## 1.0.0
 
 First version.
